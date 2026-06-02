@@ -1,0 +1,33 @@
+{
+  "name": "api-tarefas",
+  "version": "1.0.0",
+  "description": "Este repositório contém a estrutura inicial de uma API de gerenciamento de tarefas, desenvolvida com Node.js, Express e TypeScript. O objetivo desta atividade é que os alunos completem as funcionalidades pendentes, tanto na API RESTful quanto nas páginas renderizadas com EJS.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "ts-node-dev --respawn src/app.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "ejs": "^5.0.2",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@types/ejs": "^3.1.5",
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.6.0",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^6.0.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Lucaszgb7/api-lucas.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Lucaszgb7/api-lucas/issues"
+  },
+  "homepage": "https://github.com/Lucaszgb7/api-lucas#readme"
+}

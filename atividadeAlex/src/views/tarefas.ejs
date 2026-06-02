@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Tarefas</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+
+<body>
+  <div class="container">
+
+    <h1>📋 Tarefas</h1>
+
+    <a class="btn" href="/pagina/cadastrar">+ Nova Tarefa</a>
+
+    <ul>
+      <% tarefas.forEach(t => { %>
+        <li>
+          <div>
+            <strong><%= t.titulo %></strong>
+            <small>(<%= t.prioridade %>)</small>
+          </div>
+
+          <div>
+            <a href="/pagina/tarefas/<%= t.id %>">Ver</a>
+
+            <form action="/tarefas/<%= t.id %>/concluir" method="POST" style="display:inline;">
+              <button class="btn-concluir">✔</button>
+            </form>
+
+            <form action="/tarefas/<%= t.id %>/excluir" method="POST" style="display:inline;">
+              <button class="btn-excluir">🗑</button>
+            </form>
+          </div>
+        </li>
+      <% }) %>
+    </ul>
+
+  </div>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Cadastrar</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+
+<body>
+  <div class="container">
+
+    <h1>➕ Nova Tarefa</h1>
+
+    <form action="/tarefas/cadastrar" method="POST">
+
+      <input name="titulo" placeholder="Título" required>
+
+      <textarea name="descricao" placeholder="Descrição"></textarea>
+
+      <select name="prioridade" required>
+        <option value="alta">Alta</option>
+        <option value="media">Média</option>
+        <option value="baixa">Baixa</option>
+      </select>
+
+      <button class="btn" type="submit">Salvar</button>
+
+    </form>
+
+    <br>
+    <a href="/pagina/tarefas">Voltar</a>
+
+  </div>
+</body>
+</html>

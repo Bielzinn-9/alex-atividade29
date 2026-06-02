@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Detalhe</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+
+<body>
+  <div class="container">
+
+    <h1>📌 Detalhe da Tarefa</h1>
+
+    <p><strong>Título:</strong> <%= tarefa.titulo %></p>
+    <p><strong>Descrição:</strong> <%= tarefa.descricao %></p>
+    <p><strong>Prioridade:</strong> <%= tarefa.prioridade %></p>
+    <p><strong>Status:</strong>
+      <%= tarefa.concluida ? "Concluída ✔" : "Pendente ❌" %>
+    </p>
+
+    <a href="/pagina/tarefas" class="btn">Voltar</a>
+
+  </div>
+</body>
+</html>
